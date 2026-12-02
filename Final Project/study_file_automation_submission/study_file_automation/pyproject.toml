@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "study-file-automation"
+version = "1.0.0"
+description = "A portable, logged, and automatically scheduled file organizer with Streamlit metrics"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Student project"}]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["study_organizer*"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+workspace/organized/*
+workspace/logs/*
+workspace/inbox/*
+!workspace/organized/.gitkeep
+!workspace/logs/.gitkeep
+!workspace/inbox/.gitkeep

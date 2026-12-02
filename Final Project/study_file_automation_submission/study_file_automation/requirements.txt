@@ -1,0 +1,5 @@
+# Core organizer, scheduler, usage tracker, doctests, and unittest use Python's standard library.
+# These dependencies support only the Streamlit visual dashboard and editable package installation.
+streamlit>=1.35,<2
+pandas>=2.0,<3
+-e .

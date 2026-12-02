@@ -1,0 +1,4 @@
+Study tasks:
+- Test the organizer library.
+- Confirm file name collision behavior.
+- Present the Streamlit dashboard.

@@ -1,0 +1,4 @@
+company,cik,form,date,path,n,ks,p_value,violation,status
+WEIS MARKETS INC,105418,10-Q,2026-11-05,edgar/data/105418/0000105418-26-000058.txt,492,0.06257415501350105,0.012,True,tested
+WEIS MARKETS INC,105418,8-K,2026-11-03,edgar/data/105418/0000105418-26-000055.txt,0,,,False,insufficient
+WEIS MARKETS INC,105418,8-K,2026-11-03,edgar/data/105418/0000105418-26-000056.txt,0,,,False,insufficient
